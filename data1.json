@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-27T08:27:53-05:00",
-  "through": "2026-11-26",
+  "updated": "2026-11-30T10:03:05-05:00",
+  "through": "2026-11-29",
   "tradeDate": "2026-11-05",
   "sides": [
     {
@@ -12,13 +12,13 @@
           "name": "Nazem Kadri",
           "nhl": "COL",
           "pos": "C,LW,RW",
-          "gp": 8,
+          "gp": 10,
           "g": 0,
-          "a": 4,
+          "a": 5,
           "ppp": 2,
-          "sog": 23,
+          "sog": 27,
           "hit": 3,
-          "blk": 1,
+          "blk": 2,
           "note": ""
         }
       ]
@@ -32,13 +32,13 @@
           "name": "Shayne Gostisbehere",
           "nhl": "CAR",
           "pos": "D",
-          "gp": 8,
+          "gp": 9,
           "g": 1,
-          "a": 6,
+          "a": 7,
           "ppp": 3,
-          "sog": 15,
-          "hit": 2,
-          "blk": 6,
+          "sog": 16,
+          "hit": 3,
+          "blk": 7,
           "note": ""
         }
       ]
