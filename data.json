@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T13:45:00-05:00",
-  "through": "2026-11-30",
+  "updated": "2026-12-02T11:35:00-05:00",
+  "through": "2026-12-01",
   "tradeDate": "2026-11-16",
   "sides": [
     {
@@ -45,9 +45,9 @@
           "name": "Aleksander Barkov",
           "nhl": "FLA",
           "pos": "C",
-          "gp": 3,
+          "gp": 4,
           "g": 1,
-          "a": 0,
+          "a": 2,
           "ppp": 0,
           "sog": 4,
           "hit": 0,
