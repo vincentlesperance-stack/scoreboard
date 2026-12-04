@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T09:25:00-05:00",
-  "through": "2026-12-02",
+  "updated": "2026-12-04T10:05:00-05:00",
+  "through": "2026-12-03",
   "tradeDate": "2026-11-16",
   "sides": [
     {
@@ -45,7 +45,7 @@
           "name": "Aleksander Barkov",
           "nhl": "FLA",
           "pos": "C",
-          "gp": 4,
+          "gp": 5,
           "g": 1,
           "a": 2,
           "ppp": 0,
@@ -58,13 +58,13 @@
           "name": "Mika Zibanejad",
           "nhl": "NYR",
           "pos": "C,RW",
-          "gp": 6,
-          "g": 2,
-          "a": 0,
-          "ppp": 2,
-          "sog": 13,
-          "hit": 3,
-          "blk": 0,
+          "gp": 7,
+          "g": 4,
+          "a": 1,
+          "ppp": 4,
+          "sog": 15,
+          "hit": 4,
+          "blk": 1,
           "note": ""
         }
       ]
