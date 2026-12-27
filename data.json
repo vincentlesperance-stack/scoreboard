@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T09:24:00-05:00",
-  "through": "2026-12-23",
+  "updated": "2026-12-27T16:58:00-05:00",
+  "through": "2026-12-26",
   "tradeDate": "2026-11-16",
   "sides": [
     {
@@ -12,11 +12,11 @@
           "name": "Sidney Crosby",
           "nhl": "PIT",
           "pos": "C",
-          "gp": 17,
+          "gp": 18,
           "g": 5,
           "a": 7,
           "ppp": 2,
-          "sog": 39,
+          "sog": 40,
           "hit": 11,
           "blk": 9,
           "note": ""
@@ -25,14 +25,14 @@
           "name": "Juraj Slafkovský",
           "nhl": "MTL",
           "pos": "LW,RW",
-          "gp": 18,
+          "gp": 19,
           "g": 5,
           "a": 8,
           "ppp": 7,
-          "sog": 41,
-          "hit": 37,
+          "sog": 43,
+          "hit": 38,
           "blk": 24,
-          "note": ""
+          "note": "O, last played Dec 26"
         }
       ]
     },
@@ -45,11 +45,11 @@
           "name": "Aleksander Barkov",
           "nhl": "FLA",
           "pos": "C",
-          "gp": 13,
+          "gp": 14,
           "g": 4,
-          "a": 9,
-          "ppp": 3,
-          "sog": 22,
+          "a": 10,
+          "ppp": 4,
+          "sog": 25,
           "hit": 4,
           "blk": 4,
           "note": ""
