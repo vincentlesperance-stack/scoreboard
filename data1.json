@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T16:58:00-05:00",
-  "through": "2026-12-26",
+  "updated": "2026-12-28T09:45:00-05:00",
+  "through": "2026-12-27",
   "tradeDate": "2026-11-05",
   "sides": [
     {
@@ -12,11 +12,11 @@
           "name": "Nazem Kadri",
           "nhl": "COL",
           "pos": "C,LW,RW",
-          "gp": 20,
+          "gp": 21,
           "g": 5,
           "a": 8,
           "ppp": 3,
-          "sog": 54,
+          "sog": 55,
           "hit": 10,
           "blk": 4,
           "note": ""
