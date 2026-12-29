@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T09:45:00-05:00",
-  "through": "2026-12-27",
+  "updated": "2026-12-29T09:35:00-05:00",
+  "through": "2026-12-28",
   "tradeDate": "2026-11-05",
   "sides": [
     {
@@ -32,13 +32,13 @@
           "name": "Shayne Gostisbehere",
           "nhl": "CAR",
           "pos": "D",
-          "gp": 20,
+          "gp": 21,
           "g": 4,
           "a": 13,
           "ppp": 9,
-          "sog": 36,
+          "sog": 38,
           "hit": 6,
-          "blk": 16,
+          "blk": 18,
           "note": ""
         }
       ]
